@@ -1,3 +1,17 @@
+# 🛡️ Filtering Server — Filtragem de conteúdo
+
+![Tecnologia](https://img.shields.io/badge/Tecnologia-Raspberry%20Pi-blue) ![Contexto](https://img.shields.io/badge/Contexto-Pi-hole-green) ![Resumo](https://img.shields.io/badge/Resumo-PT--BR-yellow)
+
+## 🎯 Visão geral
+
+Projeto de filtragem de conteúdo para Raspberry Pi, com Pi-hole, OpenDNS FamilyShield, Squid e DansGuardian. A compatibilidade das dependências deve ser verificada antes da implantação.
+
+> Revisão exclusivamente documental. O conteúdo original, referências e créditos estão preservados abaixo. Instalação e funcionalidades não foram revalidadas.
+
+---
+
+## 📚 Documentação original
+
 Este projeto configura um Raspberry Pi como um servidor de filtragem de conteúdo para fornecer um ambiente de internet mais seguro para crianças. Ele utiliza Pi-hole, OpenDNS FamilyShield, Squid e DansGuardian para bloquear anúncios, rastreadores e conteúdo inadequado.
 
 Visão Geral do Script
